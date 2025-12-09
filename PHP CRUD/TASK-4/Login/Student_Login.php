@@ -1,0 +1,42 @@
+<?php
+ include("../Connection/connection.php");
+ 
+?>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <title>Student Login</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.0.0/dist/css/bootstrap.min.css">
+</head>
+<body class="bg-light">
+    <div class="container d-flex justify-content-center align-items-center" style="height: 100vh;">
+        <div class="card shadow-lg p-4 " style="width: 400px;margin-top: 2%;">
+            <h3 class="text-center">Student Login</h3>
+            <hr>
+            <form action="Student_Login_Backend.php" method="POST">
+                
+                <div class="form-group">
+                    <label>Email</label>
+                    <input type="email" name="Login_email" class="form-control" placeholder="Enter your email" required>
+                </div>
+                <div class="form-group">
+                    <label>Password</label>
+                    <input type="password" name="Login_password" class="form-control" placeholder="Enter your password" required>
+                </div>
+               
+               
+                <button type="submit" name="Login_Student_btn" class="btn btn-primary btn-block">Login</button>
+            </form>
+        </div>
+    </div>
+    <script src="https://code.jquery.com/jquery-3.2.1.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.12.9/dist/umd/popper.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.0.0/dist/js/bootstrap.min.js"></script>
+</body>
+</html><br><br>
+
+<?php
+ include("Footer.php");
+?>
